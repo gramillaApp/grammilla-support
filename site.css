@@ -113,14 +113,14 @@ figcaption strong { display: block; color: var(--ink); font-size: 18px; margin-b
 .hero-copy { grid-area: copy; }
 .hero > .world-art { grid-area: art; margin: 0; align-self: end; }
 .hero > .lesson { grid-area: sample; align-self: start; }
-@media (max-width: 760px) { .hero { grid-template-areas: "art" "copy" "sample"; } }
+@media (max-width: 760px) { .hero { grid-template-areas: "copy" "art" "sample"; padding-block: 12px 40px; } }
 
-.support-top { padding-block: 4px 0; }
-.support-top .support { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border-radius: 14px; background: #fffaf0; }
-.support-top h2 { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 17px; margin: 0 0 4px; }
-.support-top p { font-size: 14px; margin: 0; color: var(--muted); }
-.support-top .btn { flex-shrink: 0; padding: 9px 14px; font-size: 14px; }
-@media (max-width: 520px) { .support-top .support { flex-wrap: wrap; padding: 14px 16px; } }
+.support-end { padding-block: 8px 56px; }
+.support-end .support { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 22px; border-radius: 14px; background: #fffaf0; }
+.support-end h2 { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 17px; margin: 0 0 4px; }
+.support-end p { font-size: 14px; margin: 0; color: var(--muted); }
+.support-end .btn { flex-shrink: 0; padding: 9px 14px; font-size: 14px; }
+@media (max-width: 520px) { .support-end .support { flex-wrap: wrap; padding: 14px 16px; } }
 
 /* Meet the teacher behind Grammilla. */
 .creator-panel { padding: clamp(24px, 4vw, 48px); border: 1px solid #d8bb79; border-radius: 28px; background: linear-gradient(135deg, #fff3d7, #fffcf3 65%); box-shadow: 0 18px 50px #6a4e180d; }
@@ -160,3 +160,17 @@ figcaption strong { display: block; color: var(--ink); font-size: 18px; margin-b
   .creator-play { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .creator-youtube, .creator-social { transition: none; } }
+
+/* App intro and store buttons on the first screen (support block moved to the end of the page). */
+@media (min-width: 761px) { .hero { padding-top: 36px; } }
+@media (max-width: 520px) {
+  header { padding-block: 16px 8px; }
+  header > *, .header-links, .header-links > * { min-width: 0; max-width: 100%; }
+  .header-links { width: 100%; }
+  nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; max-width: 100%; gap: 18px; padding-bottom: 4px; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  .hero h1 { font-size: 34px; margin: 10px 0 14px; }
+  .hero .intro { font-size: 17px; }
+  .hero .muted { display: none; }
+  .hero .actions { margin-top: 18px; }
+}
