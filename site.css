@@ -173,4 +173,6 @@ figcaption strong { display: block; color: var(--ink); font-size: 18px; margin-b
   .hero .intro { font-size: 17px; }
   .hero .muted { display: none; }
   .hero .actions { margin-top: 18px; }
+  .language-notice { margin-top: 8px; padding: 10px 14px; font-size: 15px; line-height: 1.4; }
+  .language-notice p { display: none; }
 }
