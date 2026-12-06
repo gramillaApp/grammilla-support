@@ -79,7 +79,9 @@ nav a:hover { color: var(--gold); text-decoration: underline; }
 /* ---------- Hero: the oak at night ---------- */
 .night-top { position: relative; isolation: isolate; overflow: hidden; }
 .hero { min-height: clamp(500px, calc(82vh - 96px), 640px); display: flex; align-items: center; }
-.hero-art img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%; }
+.hero-art img { position: absolute; inset: 0 0 auto 0; z-index: -2; width: 100%; height: 860px; object-fit: cover; object-position: 30% 40%;
+  -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+/* Same picture scale in every language: the night simply continues below it when a page's text is longer. */
 .night-top::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: linear-gradient(90deg, #0c1c17f2 0%, #0c1c17e0 30%, #0c1c1799 48%, #0c1c1700 68%),
               linear-gradient(0deg, #10231d 0%, #10231d00 18%); }
