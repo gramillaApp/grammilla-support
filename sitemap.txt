@@ -4,3 +4,4 @@ https://gramillaapp.github.io/grammilla-support/ru/
 https://gramillaapp.github.io/grammilla-support/de/
 https://gramillaapp.github.io/grammilla-support/es/
 https://gramillaapp.github.io/grammilla-support/fr/
+https://gramillaapp.github.io/grammilla-support/pt/

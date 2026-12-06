@@ -60,4 +60,14 @@
     <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/russian-grammar-exercises-android.jpg</image:loc></image:image>
     <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/russian-vocabulary-practice-android.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://gramillaapp.github.io/grammilla-support/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/lukomorye/og-pt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/lukomorye/lukomorye-world-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/russian-alphabet-lesson-ipad.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/learn-russian-topics-android.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/russian-grammar-exercises-android.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gramillaapp.github.io/grammilla-support/assets/russian-vocabulary-practice-android.jpg</image:loc></image:image>
+  </url>
 </urlset>
