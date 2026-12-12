@@ -107,6 +107,8 @@ nav a:hover { color: var(--gold); text-decoration: underline; }
 .btn:active { transform: translateY(1px); }
 .store-ios, .btn.primary { background: var(--gold); color: #241800; box-shadow: inset 0 -3px 0 #a87412; }
 .store-ios:hover, .btn.primary:hover { background: #ecbd5f; }
+.store-icon { width: 20px; height: 20px; flex: 0 0 auto; margin-right: 10px; fill: currentColor; }
+.store-short { display: none; }
 .store-play, .btn.secondary { background: transparent; color: var(--moon); border: 2px solid #f2e7c980; }
 .store-play:hover { border-color: var(--moon); background: #ffffff10; }
 .paper .btn.secondary { color: var(--ink); border-color: var(--ink-2); }
@@ -277,8 +279,20 @@ details p { margin: -4px 0 20px; color: var(--ink-2); max-width: 70ch; }
   .hero h1 { font-size: 36px; margin-bottom: 14px; }
   .hero .intro { font-size: 17px; }
   .hero .muted { display: none; }
-  .actions { margin-top: 18px; }
+  .actions { margin-top: 18px; flex-wrap: nowrap; gap: 10px; }
   .actions .btn { flex: 1 1 100%; }
+  /* Two compact store buttons side by side: icon + store name (full wording stays as the accessible name). */
+  .actions .btn.store { flex: 1 1 0; min-width: 0; padding: 10px 12px; font-size: 15.5px; white-space: nowrap; }
+  .store-full { display: none; }
+  .store-short { display: inline; }
+  .hero h1 { font-size: 33px; margin-bottom: 4px; }
+  /* Phone: store buttons right under the headline, the description follows. */
+  .hero-copy { display: flex; flex-direction: column; }
+  .hero-copy > h1 { order: 1; }
+  .hero-copy > .actions { order: 2; margin-top: 14px; }
+  .hero-copy > .note { order: 3; margin-top: 10px; }
+  .hero-copy > .language-notice { order: 4; }
+  .hero-copy > .intro { order: 5; margin-top: 18px; }
   .language-notice { margin-top: 12px; padding: 10px 14px; font-size: 14.5px; line-height: 1.4; }
   .language-notice p { display: none; }
 
